@@ -1,0 +1,16 @@
+# Environments
+venv/
+myenv/
+.env
+
+# Node
+node_modules/
+dist/
+build/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Database (if any)
+*.sqlite3
